@@ -1,0 +1,25 @@
+return {
+	"stevearc/oil.nvim",
+	lazy = false,
+	-- Optional dependencies
+	dependencies = { { "nvim-mini/mini.icons", opts = {} } },
+	-- dependencies = { "nvim-tree/nvim-web-devicons" }, -- use if you prefer nvim-web-devicons
+	-- Lazy loading is not recommended because it is very tricky to make it work correctly in all situations.
+	---@module 'oil'
+	---@type oil.SetupOpts
+	opts = {
+		columns = {
+			"icon",
+			"permissions",
+			"size",
+			-- "mtime",
+		},
+		constrain_cursor = "name",
+		view_options = {
+			-- show_hidden = true,
+		}
+	},
+	keys = {
+		{ "_", "<CMD>Oil<CR>", mode = "n", desc = "Oil" },
+	},
+}
